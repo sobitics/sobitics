@@ -19,7 +19,7 @@ What drives me is a simple but hard problem: most personalized medicine solution
 - **Retinal OCT:** at the University of Isfahan I spent two years collecting and curating a **retinal OCT dataset** of diabetic macular edema patients treated with anti-VEGF, then modeling treatment response. A diffusion-model paper on this is **under peer review**.
 - **Neuroimaging:** at Universitätsklinikum Magdeburg I applied **deep learning and radiomics to brain MRI** (optic chiasm) to identify **Multiple Sclerosis**.
 - **Clinical-trial data:** at Clariness I built data-matching pipelines on patient-recruitment data and I shipped them as apps the team used, which cut processing time to seconds.
-- **Startup:** I am building **[Retfit](https://retfit.de)**, an AI decision-support tool for ophthalmology. It went through a 3-month accelerator and took 🥉 3rd place at Startup Fight Club competition.
+- **Startup:** I am building **[Retfit](https://retfit.de)**, an AI decision-support tool for ophthalmology. It went through a 3-month accelerator and took 🥉 3rd place at Startup Fight Club competition. Our journey continues...
 
 ### 🧪 Selected projects
 
